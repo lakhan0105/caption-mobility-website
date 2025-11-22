@@ -104,7 +104,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* ⭐ NEW — 5000+ Riders Highlight (RIGHT BELOW HERO) */}
+      {/* number of customers */}
       <section className="mt-6 px-6 md:px-16">
         <div className="bg-[#02CD5A]/10 border border-[#02CD5A]/20 rounded-2xl py-4 px-6 text-center shadow-sm">
           <h3 className="text-3xl md:text-4xl font-bold text-[#02CD5A]">
@@ -116,7 +116,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* ⭐ CLEAN THIN MARQUEE STRIP */}
+      {/* BRAND NAMES */}
       <section className="mt-8 px-6 md:px-16">
         <div className="overflow-hidden whitespace-nowrap py-3">
           <div className="animate-marquee flex gap-12 text-gray-600 font-medium text-lg opacity-80">
